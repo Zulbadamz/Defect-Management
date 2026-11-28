@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Airbnb Clone (React + TypeScript)
 
 A plain client-side React app (Vite + TypeScript), converted from a Next.js app.
@@ -45,3 +46,6 @@ Build for production:
 npm run build
 npm run preview
 ```
+=======
+# Defect-Management
+>>>>>>> 03ec909d9792c98327644884104e479974b7dd9f
